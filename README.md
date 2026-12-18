@@ -11,11 +11,11 @@ FloraScan is an Android application built with Flutter that brings flower recogn
 
 ## Download
 
-<a href="https://github.com/YOUR_USERNAME/FloraScan-Android/releases/latest">
+<a href="https://github.com/ASHQEELA/FloraScan-Android/releases/latest">
   **Download the latest Android release**
 </a>
 
-Open the [latest release](https://github.com/YOUR_USERNAME/FloraScan-Android/releases/latest), review its release notes, and download the APK listed under **Assets**.
+Open the [latest release](https://github.com/ASHQEELA/FloraScan-Android/releases/latest), review its release notes, and download the APK listed under **Assets**.
 
 | APK | Intended device |
 |---|---|
@@ -107,7 +107,7 @@ Review the privacy information supplied with the specific release before enablin
 
 ## Releases and version history
 
-All public Android builds are published through [GitHub Releases](https://github.com/YOUR_USERNAME/FloraScan-Android/releases).
+All public Android builds are published through [GitHub Releases](https://github.com/ASHQEELA/FloraScan-Android/releases).
 
 Each release should include:
 
@@ -118,7 +118,7 @@ Each release should include:
 - A SHA-256 checksum for each APK.
 - Known issues or important upgrade instructions.
 
-See [all releases](https://github.com/YOUR_USERNAME/FloraScan-Android/releases).
+See [all releases](https://github.com/ASHQEELA/FloraScan-Android/releases).
 
 ## Project and development source
 
@@ -153,7 +153,7 @@ If you encounter a problem:
 4. Describe the steps that reproduce the issue.
 5. Attach screenshots or logs only after removing personal or sensitive information.
 
-Report issues through the [GitHub Issues page](https://github.com/YOUR_USERNAME/FloraScan-Android/issues).
+Report issues through the [GitHub Issues page](https://github.com/ASHQEELA/FloraScan-Android/issues).
 
 ---
 
