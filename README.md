@@ -4,8 +4,8 @@
 
 FloraScan is an Android application built with Flutter that brings flower recognition and botanical information to mobile devices. Its core recognition experience runs on-device using MobileNetV3-Large, ONNX Runtime, and the Oxford Flowers102 category set.
 
-[![Latest Release](https://img.shields.io/github/v/release/YOUR_USERNAME/FloraScan-Android?display_name=tag&sort=semver)](https://github.com/YOUR_USERNAME/FloraScan-Android/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/YOUR_USERNAME/FloraScan-Android/total)](https://github.com/YOUR_USERNAME/FloraScan-Android/releases)
+[![Latest Release](https://img.shields.io/github/v/release/YOUR_USERNAME/FloraScan-Android?display_name=tag&sort=semver)](https://github.com/ASHQEELA/FloraScan-Android/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/YOUR_USERNAME/FloraScan-Android/total)](https://github.com/ASHQEELA/FloraScan-Android/releases)
 [![Platform](https://img.shields.io/badge/platform-Android-brightgreen)](https://www.android.com/)
 [![Built with Flutter](https://img.shields.io/badge/built%20with-Flutter-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
 
