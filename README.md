@@ -19,10 +19,9 @@ Open the [latest release](https://github.com/ASHQEELA/FloraScan-Android/releases
 
 | APK | Intended device |
 |---|---|
-| `app-arm64-v8a-release.apk` | Most modern 64-bit Android phones |
-| `app-armeabi-v7a-release.apk` | Compatible 32-bit ARM devices, if published |
-| `app-x86_64-release.apk` | Compatible x86-64 Android devices, if published |
-| `app-release.apk` | Universal APK, if published |
+| `FloraScan-1.0.1-arm64-v8a-release.apk` | Most modern 64-bit Android phones |
+| `FloraScan-1.0.1-armeabi-v7a-release.apk` | Compatible 32-bit ARM devices, if published |
+| `FloraScan-1.0.1-x86_64-release.apk` | Compatible x86-64 Android devices, if published |
 
 Only download APKs from this repository's official Releases page. If you are unsure which build your device supports, use the universal APK when one is provided.
 
