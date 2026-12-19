@@ -124,10 +124,6 @@ See [all releases](https://github.com/ASHQEELA/FloraScan-Android/releases).
 
 The Android distribution repository is intended for application downloads. For implementation details, development documentation, model training, and backend setup, visit the main source repository:
 
-**[FloraScan — source code and technical documentation](https://github.com/ASHQEELA/FloraScan)**
-
-The source project includes additional documentation for the development phases, model training and export, Firebase setup, and release preparation.
-
 ## Research and acknowledgements
 
 FloraScan's recognition categories are based on the Oxford Flowers102 dataset.
