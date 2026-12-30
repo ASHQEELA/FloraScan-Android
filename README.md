@@ -6,10 +6,10 @@
 **AI-powered flower recognition and botanical reference, designed for offline use.**
 
 
-[![Latest Release](https://img.shields.io/github/v/release/ASHQEELA/FloraScan-Android?display_name=tag&sort=semver)](https://github.com/ASHQEELA/FloraScan-Android/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ASHQEELA/FloraScan-Android/total)](https://github.com/ASHQEELA/FloraScan-Android/releases)
-[![Platform](https://img.shields.io/badge/platform-Android-brightgreen)](https://www.android.com/)
-[![Built with Flutter](https://img.shields.io/badge/built%20with-Flutter-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
+[![Latest Release](https://img.shields.io/github/v/release/ASHQEELA/FloraScan-Android?display_name=tag&sort=semver&style=flat-square)](https://github.com/ASHQEELA/FloraScan-Android/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ASHQEELA/FloraScan-Android/total?style=flat-square)](https://github.com/ASHQEELA/FloraScan-Android/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android-brightgreen?style=flat-square&logo=android)](https://www.android.com/)
+[![Built with Flutter](https://img.shields.io/badge/Built%20with-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](https://flutter.dev/)
 </div>
 FloraScan is an Android application built with Flutter that brings flower recognition and botanical information to mobile devices. Its core recognition experience runs on-device using MobileNetV3-Large, ONNX Runtime, and the Oxford Flowers102 category set.
 
@@ -24,9 +24,9 @@ Open the [latest release](https://github.com/ASHQEELA/FloraScan-Android/releases
 
 | APK | Intended device |
 |---|---|
-| `FloraScan-1.0.3-arm64-v8a-release.apk` | Most modern 64-bit Android phones |
-| `FloraScan-1.0.3-armeabi-v7a-release.apk` | Compatible 32-bit ARM devices |
-| `FloraScan-1.0.3-x86_64-release.apk` | Compatible x86-64 Android devices |
+| `FloraScan-1.0.x-arm64-v8a-release.apk` | Most modern 64-bit Android phones |
+| `FloraScan-1.0.x-armeabi-v7a-release.apk` | Compatible 32-bit ARM devices |
+| `FloraScan-1.0.x-x86_64-release.apk` | Compatible x86-64 Android devices |
 
 Only download APKs from this repository's official Releases page. If you are unsure which build your device supports, use the **arm64-v8a-release.apk**.
 
