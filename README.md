@@ -153,6 +153,12 @@ If you encounter a problem:
 
 Report issues through the [GitHub Issues page](https://github.com/ASHQEELA/FloraScan-Android/issues).
 
+## License
+
+FloraScan is distributed under the MIT license with common clause.
+
+See the [LICENSE](LICENSE) file for details.
+
 ---
 
 <p align="center">
